@@ -75,9 +75,9 @@ h1,h2,h3,p,figure{margin:0}
 
 /* Sombras de folhas (imagem da marca) */
 .leaf{position:absolute;pointer-events:none;background:center/contain no-repeat;opacity:.13;transform-origin:20% 10%;animation:sway 11s ease-in-out infinite alternate;z-index:0}
-.leaf.l1{background-image:url(leaf1.webp)}
-.leaf.l2{background-image:url(leaf2.webp)}
-.leaf.l3{background-image:url(leaf3.webp)}
+.leaf.l1{background-image:url(media/leaf1.webp)}
+.leaf.l2{background-image:url(media/leaf2.webp)}
+.leaf.l3{background-image:url(media/leaf3.webp)}
 @keyframes sway{0%{transform:translate3d(0,0,0) rotate(0) skewX(0)}50%{transform:translate3d(-1.2%,.8%,0) rotate(1.4deg) skewX(-1deg)}100%{transform:translate3d(1%,-.6%,0) rotate(-1deg) skewX(1deg)}}
 .lines-bg{position:absolute;pointer-events:none;color:var(--areia)}
 .lines-bg svg{width:100%;height:100%}
@@ -208,7 +208,8 @@ h1,h2,h3,p,figure{margin:0}
 .hrow{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line)}
 .hrow .d{display:flex;align-items:center;gap:10px;font-size:.68rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase}
 .hrow .t{font-size:1.15rem;font-weight:400;font-variant-numeric:tabular-nums;color:var(--deep)}
-.hrow .t.closed{font-weight:300;color:var(--wood)}
+.hrow .t.closed{font-size:.86rem;font-weight:300;letter-spacing:.04em;color:var(--wood)}
+.hrow.open .d{font-weight:700;color:var(--deep)}
 .hrow.today .d{font-weight:700;color:var(--deep)}
 .today-tag{font-size:.56rem;letter-spacing:.18em;padding:4px 9px;border-radius:999px;background:var(--wood);color:var(--off)}
 .status{display:inline-flex;align-items:center;gap:10px;font-size:.68rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase}
@@ -249,7 +250,7 @@ h1,h2,h3,p,figure{margin:0}
 .rv-text{position:relative;font-size:.98rem;font-weight:400;line-height:1.7;color:var(--deep);display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .rv-card.open .rv-text{-webkit-line-clamp:unset;display:block}
 .rv-more{position:relative;align-self:flex-start;background:none;border:0;padding:0;font:600 .66rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--wood);cursor:pointer;border-bottom:1px solid var(--line)}
-.rv-photo{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/3}
+.rv-photo{position:relative;border-radius:12px;overflow:hidden;height:220px}
 .rv-photo img{width:100%;height:100%;object-fit:cover}
 .rv-tag{position:absolute;top:18px;right:20px;z-index:1;font-size:.58rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--areia);color:var(--wood)}
 .rv-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:20px}
@@ -259,7 +260,7 @@ h1,h2,h3,p,figure{margin:0}
 
 /* CTA com foto de fundo + formulário */
 .cta{position:relative;padding:clamp(110px,12vw,170px) 0 clamp(160px,16vw,230px);color:var(--off);overflow:hidden}
-.cta-bg{position:absolute;inset:0;background:url(cta.jpg) center/cover;filter:sepia(.15) saturate(.8)}
+.cta-bg{position:absolute;inset:0;background:url(media/nooma-perolado.jpg) center 60%/cover;filter:sepia(.15) saturate(.8)}
 .cta-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(73,57,46,.9),rgba(73,57,46,.62))}
 .cta .wrap{position:relative;display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,6vw,100px);align-items:start}
 .cta-l{display:grid;gap:26px;justify-items:start}
@@ -379,8 +380,8 @@ h1,h2,h3,p,figure{margin:0}
 <main>
   <div class="intro">
     <section class="hero" id="inicio">
-      <img class="poster" src="poster_hero.jpg" alt="">
-      <video id="heroVideo" src="v_hero.mp4" poster="poster_hero.jpg" autoplay muted loop playsinline preload="auto" aria-label="Vídeo: nail designer pintando unhas"></video>
+      <img class="poster" src="media/poster_hero.jpg" alt="">
+      <video id="heroVideo" src="media/v_hero.mp4" poster="media/poster_hero.jpg" autoplay muted loop playsinline preload="auto" aria-label="Vídeo: nail designer pintando unhas"></video>
       <div class="hero-tint" aria-hidden="true"></div>
       <div class="hero-content">
         <h1 class="hero-logo" aria-label="Nooma Nails">
@@ -398,9 +399,9 @@ h1,h2,h3,p,figure{margin:0}
       <div class="lines-bg" aria-hidden="true"><svg viewBox="0 135 2250 1957" preserveAspectRatio="xMidYMid slice"><use href="#b-lines"/></svg></div>
       <div class="leaf l1" aria-hidden="true"></div>
       <div class="wrap">
-        <p class="eyebrow c fade">01 — Sobre a Nooma</p>
+        <p class="eyebrow c fade">Sobre a Nooma</p>
         <div class="radius-media">
-          <figure class="radius-img clip-reveal photo"><img src="arch.jpg" alt="Mãos com unhas nude segurando uma caneca" loading="lazy"></figure>
+          <figure class="radius-img clip-reveal photo"><img src="media/nooma-francesinha.jpg" alt="Unhas francesinha amendoadas feitas na Nooma" loading="lazy"></figure>
           <div class="seal" aria-hidden="true"><svg class="ring" viewBox="0 0 200 200"><defs><path id="sealP1" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><circle cx="100" cy="100" r="97"/><circle cx="100" cy="100" r="63"/><text><textPath href="#sealP1" textLength="486" lengthAdjust="spacing">NOOMA NAILS · NOOMA NAILS · </textPath></text></svg><svg class="b" viewBox="0 0 623 630"><use href="#b-sym"/></svg></div>
         </div>
         <h2 class="h h-xl split">Sente-se<br><em>confortavelmente.</em></h2>
@@ -416,17 +417,17 @@ h1,h2,h3,p,figure{margin:0}
   <section class="carousel-sec" id="servicos">
     <div class="wrap">
       <div class="head">
-        <p class="eyebrow fade">02 — Serviços</p>
+        <p class="eyebrow fade">Serviços</p>
         <h2 class="h h-xl split">Uma pausa<br><em>feita para você.</em></h2>
         <p class="sub lines">Da ponta dos dedos a uma sensação de calma.</p>
       </div>
       <div class="car" id="car">
         <div class="car-track" id="carTrack">
-          <a class="slide photo" href="#precos" data-col="tradicionais"><div class="inner"><img src="c_trad.jpg" alt="Manicure sendo feita no salão" loading="lazy"><div class="shade"></div></div><span class="num">01</span><span class="price">R$ 60</span><h3>Manicure<br>tradicional</h3></a>
-          <a class="slide photo" href="#precos" data-col="tradicionais"><div class="inner"><img src="c_pedi.jpg" alt="Pedicure" loading="lazy"><div class="shade"></div></div><span class="num">02</span><span class="price">R$ 60</span><h3>Pedicure</h3></a>
-          <a class="slide photo" href="#precos" data-col="gel"><div class="inner"><img src="c_gel.jpg" alt="Unhas com esmaltação em gel" loading="lazy"><div class="shade"></div></div><span class="num">03</span><span class="price">a partir de R$ 90</span><h3>Esmaltação<br>em gel</h3></a>
-          <a class="slide photo" href="#precos" data-col="gel"><div class="inner"><img src="c_along.jpg" alt="Unhas alongadas" loading="lazy"><div class="shade"></div></div><span class="num">04</span><span class="price">R$ 200 · R$ 300</span><h3>Alongamento<br>&amp; blindagem</h3></a>
-          <a class="slide photo" href="#precos" data-col="adicionais"><div class="inner"><img src="c_art2.jpg" alt="Unhas nude com detalhe de nail art" loading="lazy"><div class="shade"></div></div><span class="num">05</span><span class="price">a partir de R$ 20</span><h3>Nail art</h3></a>
+          <a class="slide photo" href="#precos" data-col="tradicionais"><div class="inner"><img src="media/nooma-azul.jpg" alt="Unhas azul-marinho feitas na Nooma" loading="lazy"><div class="shade"></div></div><span class="price">R$ 60</span><h3>Manicure<br>tradicional</h3></a>
+          <a class="slide photo" href="#precos" data-col="tradicionais"><div class="inner"><img src="media/c_pedi.jpg" alt="Pedicure" loading="lazy"><div class="shade"></div></div><span class="price">R$ 60</span><h3>Pedicure</h3></a>
+          <a class="slide photo" href="#precos" data-col="gel"><div class="inner"><img src="media/nooma-marmore.jpg" alt="Esmaltação em gel com efeito marmorizado" loading="lazy"><div class="shade"></div></div><span class="price">a partir de R$ 90</span><h3>Esmaltação<br>em gel</h3></a>
+          <a class="slide photo" href="#precos" data-col="gel"><div class="inner"><img src="media/nooma-chocolate.jpg" alt="Unhas amendoadas cor chocolate" loading="lazy"><div class="shade"></div></div><span class="price">R$ 200 · R$ 300</span><h3>Alongamento<br>&amp; blindagem</h3></a>
+          <a class="slide photo" href="#precos" data-col="adicionais"><div class="inner"><img src="media/nooma-vaquinha.jpg" alt="Nail art de francesinha com estampa de vaquinha" loading="lazy"><div class="shade"></div></div><span class="price">a partir de R$ 20</span><h3>Nail art</h3></a>
         </div>
       </div>
       <div class="car-foot">
@@ -441,7 +442,7 @@ h1,h2,h3,p,figure{margin:0}
     <div class="wrap">
       <div class="prices-head">
         <div>
-          <p class="eyebrow fade">03 — Tabela</p>
+          <p class="eyebrow fade">Tabela</p>
           <h2 class="h h-lg split">Serviços <em>&amp; preços.</em></h2>
         </div>
         <div class="chips" role="group" aria-label="Destacar categoria">
@@ -475,7 +476,7 @@ h1,h2,h3,p,figure{margin:0}
     <div class="lines-bg" aria-hidden="true"><svg viewBox="0 135 2250 1957" preserveAspectRatio="xMidYMid slice"><use href="#b-lines"/></svg></div>
     <div class="leaf l3" aria-hidden="true"></div>
     <div class="wrap">
-      <p class="eyebrow c fade" id="mfTitle">04 — Nossa essência</p>
+      <p class="eyebrow c fade" id="mfTitle">Nossa essência</p>
       <span class="qmark" aria-hidden="true">&ldquo;</span>
       <p class="quote" id="quote">Aqui você é <b>bem recebida,</b> ouvida e valorizada. Um ambiente acolhedor e confiável, para ficar à vontade e sair satisfeita, feliz e com vontade de voltar.</p>
       <svg class="b signature fade" viewBox="0 0 3388 1588" role="img" aria-label="Nooma"><use href="#b-script"/></svg>
@@ -486,19 +487,18 @@ h1,h2,h3,p,figure{margin:0}
     <div class="leaf l2" aria-hidden="true"></div>
     <div class="wrap escape-grid">
       <div class="escape-text">
-        <p class="eyebrow fade">05 — Horários</p>
+        <p class="eyebrow fade">Horários</p>
         <h2 class="h h-lg split">Viva a sua<br><em>pausa Nooma.</em></h2>
         <p class="txt lines">Um espaço calmo, pensado nos detalhes, onde cuidado e acabamento andam juntos. Cada visita é um momento seu. Atendemos com hora marcada, de terça a sábado.</p>
         <div class="hours fade">
-          <div class="hrow" data-days="2,3,4,5"><span class="d">Terça a sexta</span><span class="t">9h às 20h</span></div>
-          <div class="hrow" data-days="6"><span class="d">Sábado</span><span class="t">8h às 18h</span></div>
+          <div class="hrow open" data-days="2,3,4,5"><span class="d">Terça a sexta</span><span class="t">9h às 20h</span></div>
+          <div class="hrow open" data-days="6"><span class="d">Sábado</span><span class="t">8h às 18h</span></div>
           <div class="hrow" data-days="0"><span class="d">Domingo</span><span class="t closed">Fechado</span></div>
           <div class="hrow" data-days="1"><span class="d">Segunda</span><span class="t closed">Fechado</span></div>
         </div>
-        <span class="status fade" id="status"><span class="dot"></span><span class="status-text">Terça a sábado</span></span>
         <a class="pill fade" href="#contato">Venha nos visitar</a>
       </div>
-      <div class="escape-media clip-reveal photo"><video src="v_escape.mp4" poster="poster_escape.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo: manicure lixando unhas"></video></div>
+      <div class="escape-media clip-reveal photo"><video src="media/v_escape.mp4" poster="media/poster_escape.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo: manicure lixando unhas"></video></div>
     </div>
   </section>
 
@@ -506,16 +506,16 @@ h1,h2,h3,p,figure{margin:0}
     <div class="wrap">
       <div class="soc-head">
         <div>
-          <p class="eyebrow fade">06 — @noomanails</p>
+          <p class="eyebrow fade">@noomanails</p>
           <h2 class="h h-xl split">Brilhe <em>com a gente.</em></h2>
         </div>
         <a class="pill fade" href="https://www.instagram.com/noomanails/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg> Seguir no Instagram</a>
       </div>
       <div class="ig-grid">
-        <a class="ig-item photo" href="https://www.instagram.com/noomanails/" target="_blank" rel="noopener"><img src="f3.jpg" alt="Unhas nude segurando um lenço" loading="lazy"><span class="ig-ov"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg></span></a>
-        <a class="ig-item photo" href="https://www.instagram.com/noomanails/" target="_blank" rel="noopener"><img src="f2.jpg" alt="Unhas em tom marrom" loading="lazy"><span class="ig-ov"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg></span></a>
-        <a class="ig-item photo" href="https://www.instagram.com/noomanails/" target="_blank" rel="noopener"><img src="g3.jpg" alt="Francesinha segurando caneca" loading="lazy"><span class="ig-ov"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg></span></a>
-        <a class="ig-item photo" href="https://www.instagram.com/noomanails/" target="_blank" rel="noopener"><img src="f1.jpg" alt="Mãos com unhas nude sobre manta" loading="lazy"><span class="ig-ov"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg></span></a>
+        <a class="ig-item photo" href="https://www.instagram.com/noomanails/" target="_blank" rel="noopener"><img src="media/nooma-perolado.jpg" alt="Unhas peroladas com detalhe de borboleta" loading="lazy"><span class="ig-ov"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg></span></a>
+        <a class="ig-item photo" href="https://www.instagram.com/noomanails/" target="_blank" rel="noopener"><img src="media/nooma-laranja.jpg" alt="Unhas laranja na areia" loading="lazy"><span class="ig-ov"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg></span></a>
+        <a class="ig-item photo" href="https://www.instagram.com/noomanails/" target="_blank" rel="noopener"><img src="media/nooma-chocolate.jpg" alt="Unhas cor chocolate" loading="lazy"><span class="ig-ov"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg></span></a>
+        <a class="ig-item photo" href="https://www.instagram.com/noomanails/" target="_blank" rel="noopener"><img src="media/nooma-francesinha.jpg" alt="Francesinha amendoada" loading="lazy"><span class="ig-ov"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg></span></a>
       </div>
 
       <div class="reviews" id="avaliacoes">
@@ -527,7 +527,7 @@ h1,h2,h3,p,figure{margin:0}
           <div class="rv-summary fade">
             <div class="rv-score"><b id="rvAvg">5,0</b><span class="rv-stars" id="rvAvgStars"></span></div>
             <p class="rv-count" id="rvCount"></p>
-            <a class="pill" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Ministro%20Gabriel%20de%20Rezende%20Passos%2C%20500%20-%20Moema%2C%20S%C3%A3o%20Paulo%20-%20SP" target="_blank" rel="noopener">Avaliar no Google</a>
+            <a class="pill" href="https://maps.google.com/?cid=11788670747756744192" target="_blank" rel="noopener">Avaliar no Google</a>
           </div>
         </div>
         <div class="rv-track" id="rvTrack" tabindex="0" aria-label="Avaliações de clientes"></div>
@@ -544,10 +544,9 @@ h1,h2,h3,p,figure{margin:0}
     <div class="wrap">
       <div class="cta-l">
         <div class="seal" aria-hidden="true"><svg class="ring" viewBox="0 0 200 200"><defs><path id="sealP2" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><circle cx="100" cy="100" r="97"/><circle cx="100" cy="100" r="63"/><text><textPath href="#sealP2" textLength="486" lengthAdjust="spacing">NOOMA NAILS · NOOMA NAILS · </textPath></text></svg><svg class="b" viewBox="0 0 623 630"><use href="#b-sym"/></svg></div>
-        <p class="eyebrow fade">07 — Agendamento</p>
+        <p class="eyebrow fade">Agendamento</p>
         <h2 class="h h-xl split">Agende<br><em>seu momento.</em></h2>
         <p class="txt lines">Seja para cuidar das unhas da semana, preparar um evento ou testar uma nail art nova, é só preencher e enviar. O WhatsApp abre com a mensagem pronta.</p>
-        <div class="cta-info fade"><span>Rua Ministro Gabriel de Rezende Passos, 500 · Moema</span><span class="wa-num">(11) 99100-6454</span><span>@noomanails</span></div>
       </div>
       <form class="form" id="bookForm" novalidate>
         <div class="field ff"><label for="fNome">Seu nome</label><input id="fNome" type="text" placeholder="Nome" autocomplete="given-name"></div>
@@ -564,7 +563,7 @@ h1,h2,h3,p,figure{margin:0}
   <section class="mapsec" id="contato">
     <div class="wrap map-head">
       <div>
-        <p class="eyebrow fade">08 — Localização</p>
+        <p class="eyebrow fade">Localização</p>
         <h2 class="h h-lg split">Venha <em>nos visitar.</em></h2>
       </div>
       <a class="pill fade" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Ministro%20Gabriel%20de%20Rezende%20Passos%2C%20500%20-%20Moema%2C%20S%C3%A3o%20Paulo%20-%20SP" target="_blank" rel="noopener">Abrir no Google Maps</a>
@@ -655,10 +654,6 @@ function agoraSP(){
   if (h && n.hora >= h[0] && n.hora < h[1]) { open = true; txt = 'Aberto agora · fecha às ' + h[1] + 'h'; }
   else if (h && n.hora < h[0]) txt = 'Fechado agora · abre hoje às ' + h[0] + 'h';
   else for (let i = 1; i <= 7; i++) { const d = (n.dia + i) % 7; if (HORARIOS[d]) { txt = 'Fechado agora · abre ' + (i === 1 ? 'amanhã' : DIAS[d]) + ' às ' + HORARIOS[d][0] + 'h'; break; } }
-  document.querySelectorAll('.status').forEach(function(s){ s.querySelector('.status-text').textContent = txt; s.classList.toggle('open', open); });
-  document.querySelectorAll('.hrow').forEach(function(r){
-    if (r.dataset.days.split(',').map(Number).indexOf(n.dia) > -1) { r.classList.add('today'); const t = document.createElement('span'); t.className = 'today-tag'; t.textContent = 'HOJE'; r.querySelector('.d').appendChild(t); }
-  });
   document.getElementById('fData').min = n.iso;
 })();
 
@@ -718,12 +713,16 @@ document.getElementById('bookForm').addEventListener('submit', function(e){ e.pr
 buildMsg();
 
 /* ===== AVALIAÇÕES DO GOOGLE — cole aqui as avaliações reais (copie do perfil da Nooma no Google) =====
-   Campos: nome, quando (ex.: 'há 2 meses'), nota (1 a 5), texto, foto (opcional, ex.: 'g1.jpg'), avatar (opcional) e exemplo:true para cards de modelo. */
+   Campos: nome, quando (ex.: 'há 2 meses'), nota (1 a 5), texto, foto (opcional, ex.: 'media/g1.jpg'), avatar (opcional) e exemplo:true para cards de modelo. */
 const AVALIACOES = [
-  { nome:'Nome da cliente', quando:'há 1 semana', nota:5, exemplo:true, texto:'Aqui entra uma avaliação real do Google. Copie o texto que a cliente escreveu no perfil da Nooma Nails, junto com o nome e a data, e cole neste lugar.' },
-  { nome:'Nome da cliente', quando:'há 2 semanas', nota:5, exemplo:true, texto:'Avaliações com foto chamam mais atenção: se a cliente postou foto das unhas no Google, adicione o arquivo na pasta media e informe no campo foto.', foto:'f4.jpg' },
-  { nome:'Nome da cliente', quando:'há 1 mês', nota:5, exemplo:true, texto:'Espaço para a terceira avaliação. Prefira textos que falem do atendimento, do acabamento e da durabilidade do esmalte.' },
-  { nome:'Nome da cliente', quando:'há 1 mês', nota:5, exemplo:true, texto:'Espaço para a quarta avaliação. O carrossel aceita quantas avaliações você quiser.' }
+  {"nome": "Patricia Oliveira", "quando": "nov. 2026", "nota": 5, "texto": "A Gi é perfeita! Já fiz minha unhas com outras profissionais, mas o atendimento e o profissionalismo da Gi não tem igual. Minhas unhas ficam perfeitas!", "foto": "media/rv-patricia.jpg"},
+  {"nome": "Giovanna Martins", "quando": "nov. 2026", "nota": 5, "texto": "Conheci o Nooma Nails e tive uma experiência simplesmente maravilhosa! Desde a recepção até o atendimento, tudo é pensado com muito carinho, cuidado e profissionalismo. O ambiente é lindo, aconchegante, sofisticado e transmite uma sensação de acolhimento e tranquilidade.\n\nAs profissionais são extremamente atenciosas, caprichosas e cuidadosas com cada detalhe. Dá para perceber o compromisso com a qualidade, a higiene e a excelência em cada procedimento. O resultado das unhas é impecável!\n\nÉ aquele tipo de lugar em que você se sente especial, bem cuidada e tem vontade de voltar sempre. Recomendo de olhos fechados para quem procura não apenas fazer as unhas, mas viver uma experiência diferenciada.\n\nO Nooma Nails é, sem dúvidas, um espaço que faz jus a cada detalhe! 🤍", "foto": "media/rv-giovanna.jpg"},
+  {"nome": "Bianca Maia", "quando": "nov. 2026", "nota": 5, "texto": "Excelente! A Giovanna é a minha nail designer favorita da vida e eu não troco por nadaaaaaa", "foto": "media/rv-bianca.jpg"},
+  {"nome": "Bruna Almeida", "quando": "nov. 2026", "nota": 5, "texto": "Eu amo o trabalho da Giovana, ela é impecável e super detalhista. Não troco por nada ❤️❤️", "foto": "media/rv-bruna.jpg"},
+  {"nome": "Maria Gabriela Valin Rodrigues", "quando": "nov. 2026", "nota": 5, "texto": "Atendimento perfeito e unhas maravilhosas! Além de querida e atenciosa, a Giovanna entrega um trabalho incrível e faz a esmaltação durar muito tempo! Não troco por nada e indico para todos!!"},
+  {"nome": "Rafaela Maris", "quando": "nov. 2026", "nota": 5, "texto": "Eu era traumatizada em relação à fazer as unhas até conhecer a Nooma e a Gi, em especial, só ela que cuida das minhas unhas e não troco por nada, recomendaria mil vezes o trabalho impecável dela, mudou totalmente minha relação com esse serviço e melhorou 100% minha autoestima!!! 😍😍😍"},
+  {"nome": "Camila Santos", "quando": "nov. 2026", "nota": 5, "texto": "Fazer as unhas 💅 com a Giovanna é muito delicada E detalhista. Amo fazer as unhas com ela, por todo comprometimento tbm…"},
+  {"nome": "Erica Silva", "quando": "nov. 2026", "nota": 5, "texto": "Atendimento sempre ótimo ,A Gi excelente profissional ,arrasa sempre ✨"}
 ];
 (function(){
   const STAR = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>';
